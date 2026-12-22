@@ -41,7 +41,7 @@
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription": "We need access to read clinical records",
-        "INFOPLIST_KEY_NSHealthShareUsageDescription": "We need access to read the steps from the health app",
+        "INFOPLIST_KEY_NSHealthShareUsageDescription": "We need access to read the steps and the distance from the health app",
         "INFOPLIST_KEY_NSHealthUpdateUsageDescription": "We need access to write to the health app",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
